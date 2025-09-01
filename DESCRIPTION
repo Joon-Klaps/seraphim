@@ -5,8 +5,22 @@ Version: 1.0
 Date: 2014-11-06
 Author: Simon Dellicour, Rebecca Rose, Nuno Faria, Philippe Lemey, Oliver G. Pybus
 Maintainer: Simon Dellicour <simon.dellicour@ulb.be>
-Depends: ape, doMC, fields, gdistance, HDInterval, ks, phytools, raster, RColorBrewer, R.utils, vegan
+Depends: 
+    ape,
+    doMC,
+    fields,
+    gdistance,
+    HDInterval,
+    ks,
+    phytools,
+    raster,
+    RColorBrewer,
+    R.utils,
+    vegan,
+    R (>= 4.2)
 Description: The source code for SERAPHIM is distributed under a GNU Lesser General Public License
 License: GPL-3
 NeedsCompilation: no
 Packaged: 2016-10-28 10:30:31 UTC; simondellicour
+Config/rextendr/version: 0.4.2
+SystemRequirements: Cargo (Rust's package manager), rustc >= 1.65.0, xz
